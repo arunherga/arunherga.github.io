@@ -83,6 +83,7 @@
   text-wrap: pretty;
 }
 .post-body h2 { font-size: clamp(26px, 2.5vw, 32px); }
+.post-body h2.post-sources-title { font-size: 18px; }
 .post-body h2:target { color: #4b731e; }
 .post-body h4 { font-size: 19px; }
 .post-body > div > :first-child { margin-top: 0; }

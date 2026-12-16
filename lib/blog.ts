@@ -46,7 +46,9 @@ export function renderArticle(body: string) {
     if (token.type !== "heading_open" || token.tag !== "h2") continue;
     const id = `section-${sections.length + 1}`;
     token.attrSet("id", id);
-    sections.push({ id, title: tokens[index + 1].content.replace(/^\d+\.\s+/, "") });
+    const title = tokens[index + 1].content.replace(/^\d+\.\s+/, "");
+    if (title === "Sources and publication notes") token.attrSet("class", "post-sources-title");
+    sections.push({ id, title });
   }
   return { sections, html: markdown.renderer.render(tokens, markdown.options, {}) };
 }
