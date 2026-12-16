@@ -6,6 +6,8 @@ import { SiteFooter } from "@/components/site-footer";
 import { GitHubActivity } from "@/components/github-activity";
 import { LeetCodeActivity } from "@/components/leetcode-activity";
 import { HeroSignal } from "@/components/hero-signal";
+import { PostPreview } from "@/components/post-preview";
+import { getPosts } from "@/lib/blog";
 import { certifications, experience, profile, skillGroups } from "@/lib/portfolio";
 
 const areas = [
@@ -23,6 +25,7 @@ const personJsonLd = {
 };
 
 export default function Home() {
+  const [latest] = getPosts();
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
@@ -90,8 +93,18 @@ export default function Home() {
 
         <section className="work-callout wrap"><div><span className="eyebrow">BUILT IN THE OPEN</span><h2>Tools for real platform problems.</h2><p>Kafka search, infrastructure sandboxes, latency profiling, and daily intelligence.</p></div><Link className="button-primary" href="/work/">View selected work <ArrowUpRight size={18} /></Link></section>
 
+        {latest && (
+          <section className="section wrap" aria-labelledby="blog-title">
+            <div className="experience-heading">
+              <h2 className="eyebrow" id="blog-title">05 / LATEST ON THE BLOG</h2>
+              <Link className="button-text" href="/blog/">All posts <ArrowUpRight size={16} /></Link>
+            </div>
+            <PostPreview post={latest} />
+          </section>
+        )}
+
         <section id="contact" className="section wrap contact-section" aria-labelledby="contact-title">
-          <div className="section-heading centered"><span className="eyebrow">05 / CONTACT</span><h2 id="contact-title">Let’s connect.</h2><p>Have a platform problem to talk through, a tool to build, or an idea to share? My inbox is open.</p></div>
+          <div className="section-heading centered"><span className="eyebrow">06 / CONTACT</span><h2 id="contact-title">Let’s connect.</h2><p>Have a platform problem to talk through, a tool to build, or an idea to share? My inbox is open.</p></div>
           <div className="contact-grid"><a href={profile.github} target="_blank" rel="noopener noreferrer"><Github size={20} /> GitHub <ArrowUpRight size={16} /></a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={20} /> LinkedIn <ArrowUpRight size={16} /></a><a href={profile.leetcode} target="_blank" rel="noopener noreferrer"><Trophy size={20} /> LeetCode <ArrowUpRight size={16} /></a><a href={`mailto:${profile.email}`}><Mail size={20} /> Email <ArrowUpRight size={16} /></a></div>
           <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}<ArrowUpRight size={21} /></a><p className="location-line"><MapPin size={14} /> Udupi, India <span aria-hidden="true">/</span><Database size={14} /> Platforms · Data · Tools</p>
         </section>

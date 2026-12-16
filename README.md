@@ -6,6 +6,27 @@ Profile details, skills, certifications, and projects live in `lib/portfolio.ts`
 
 The Terminal button opens a full-screen portfolio interface. Try `help`, `skills`, `certifications`, `projects`, or `cd work`; Tab completes commands, arrow keys recall history, and Escape returns to the visual site. On phones, the UI Mode button closes the terminal.
 
+## Publish a blog post
+
+1. [Create a file in content/blog](https://github.com/arunherga/arunherga.github.io/new/main/content/blog) named `YYYY-MM-DD-my-post.md`. The date is the displayed publication date. Choose a unique lowercase slug, which becomes `/blog/my-post/`.
+2. Use the format below. Leave a blank line between the title, short summary and body. Each `##` heading appears in the contents list when there are two or more sections.
+3. Optionally add a 4∶3 cover at `public/blog-covers/my-post.png`. Use the same slug as the article without the date.
+4. Commit to `main` when ready. GitHub Pages publishes every post in the folder, including future dates. The newest post also appears on the homepage. Keep drafts and private research outside this public repository.
+
+```md
+# My article title
+
+A short summary for the blog listing and social preview.
+
+## First section
+
+Write the article here. Lists, links and Markdown tables work.
+
+## Second section
+
+Continue here.
+```
+
 ## Project walkthrough
 
 The Work page includes a 40-second illustrated walkthrough made with [Remotion Player](https://www.remotion.dev/docs/player). Each project has its own scene in `components/work-scenes.tsx`: a searchable terminal for kgrep, a resource lifecycle for Terraform, a timing dashboard for Kafka latency, a daily briefing for recycling intelligence, and a company-exposure map for global equity intelligence. Chapter metadata and duration live in `lib/work-film.ts`; `components/work-film-player.tsx` connects the scenes to Remotion's frame clock. Visitors can choose a static project preview before loading the player. The player is dynamically imported only after a click. There is no video render service or third-party media request, so GitHub Pages continues to serve the whole site.

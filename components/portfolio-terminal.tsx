@@ -6,7 +6,7 @@ import { ArrowUpRight, Monitor, Terminal, X } from "lucide-react";
 import { certifications, profile, projects, skillGroups } from "@/lib/portfolio";
 
 type Entry = { command: string; output: string };
-const commands = ["help", "whoami", "cat /etc/profile", "skills", "certifications", "projects", "contact", "ls", "pwd", "neofetch", "cd home", "cd about", "cd skills", "cd activity", "cd work", "cd contact", "clear", "exit"];
+const commands = ["help", "whoami", "cat /etc/profile", "skills", "certifications", "projects", "contact", "ls", "pwd", "neofetch", "cd home", "cd about", "cd skills", "cd activity", "cd work", "cd blog", "cd contact", "clear", "exit"];
 const helpText = `PROFILE
   whoami              About Arun
   cat /etc/profile    Read the engineer profile
@@ -18,6 +18,7 @@ const helpText = `PROFILE
 NAVIGATE
   ls                  List pages and sections
   cd home / work      Open a page
+  cd blog             Read public articles
   cd skills           Open the skills section
   cd activity         Open contribution calendars
   cd about / contact  Jump to a section
@@ -38,7 +39,7 @@ function outputFor(command: string): string {
     case "certifications": return certifications.map((certificate) => `${certificate.short} — ${certificate.name}\n  ${certificate.issuer}\n  ${certificate.href}`).join("\n\n");
     case "projects": case "work": return projects.map((project) => `${project.number}  ${project.name}\n    ${project.tags.join(" · ")}\n    ${project.href}`).join("\n\n") + "\n\nType 'cd work' to explore the project page.";
     case "contact": return `EMAIL     ${profile.email}\nGITHUB    github.com/arunherga\nLINKEDIN  linkedin.com/in/arunbbhat\nLEETCODE  leetcode.com/u/arunHerga\nLOCATION  ${profile.location}`;
-    case "ls": return "drwxr-xr-x  home/\ndrwxr-xr-x  about/\ndrwxr-xr-x  skills/\ndrwxr-xr-x  activity/\ndrwxr-xr-x  work/\ndrwxr-xr-x  contact/";
+    case "ls": return "drwxr-xr-x  home/\ndrwxr-xr-x  about/\ndrwxr-xr-x  skills/\ndrwxr-xr-x  activity/\ndrwxr-xr-x  work/\ndrwxr-xr-x  blog/\ndrwxr-xr-x  contact/";
     case "pwd": return "/home/arun/portfolio";
     case "neofetch": return `       /\\        arun@portfolio\n      /  \\       ─────────────────────────\n     / ab \\      Name: ${profile.name}\n    /______\\     Role: ${profile.role}\n                  Location: ${profile.location}\n                  Host: arunbhat.com\n                  Platform: GitHub Pages\n                  Stack: Kafka · Kubernetes · Terraform\n                  Languages: Go · Python · Bash`;
     default: return `Command not found: ${command}\nType 'help' to see the available portfolio commands.`;
@@ -85,7 +86,7 @@ export function PortfolioTerminal() {
     if (!command) return;
     if (command === "clear") { setEntries([]); return; }
     if (command === "exit") { setOpen(false); return; }
-    const routes: Record<string, string> = { home: "/", work: "/work/", projects: "/work/", about: "/#about", skills: "/#skills", activity: "/#activity", contact: "/#contact" };
+    const routes: Record<string, string> = { home: "/", work: "/work/", blog: "/blog/", projects: "/work/", about: "/#about", skills: "/#skills", activity: "/#activity", contact: "/#contact" };
     if (command.startsWith("cd ") && routes[command.slice(3)]) { setOpen(false); window.location.assign(routes[command.slice(3)]); return; }
     setEntries((previous) => [...previous, { command, output: outputFor(command) }]);
     inputRef.current?.focus();
@@ -118,7 +119,7 @@ export function PortfolioTerminal() {
             <div className="terminal-pane-body">
               <section><p className="terminal-command">arun@portfolio:~$ cat /etc/profile</p><h2># ENGINEER PROFILE</h2><dl className="terminal-details"><div><dt>NAME</dt><dd>{profile.name}</dd></div><div><dt>ROLE</dt><dd>{profile.role}</dd></div><div><dt>LOCATION</dt><dd>{profile.location}</dd></div><div><dt>EMAIL</dt><dd><a href={`mailto:${profile.email}`}>{profile.email}</a></dd></div></dl><p>{profile.summary}</p></section>
               <section><p className="terminal-command">arun@portfolio:~$ cat skills.md</p><h2># TOOLKIT</h2><div className="terminal-skill-list">{skillGroups.map((group) => <p key={group.id}><strong>{group.title}</strong><span>{group.skills.map((skill) => skill.name).join(" · ")}</span></p>)}</div></section>
-              <section><p className="terminal-command">arun@portfolio:~$ ls -la</p><h2># NAVIGATE</h2><div className="terminal-directory">{[{ name: "home", href: "/" }, { name: "skills", href: "/#skills" }, { name: "work", href: "/work/" }, { name: "activity", href: "/#activity" }, { name: "contact", href: "/#contact" }].map((item) => <a key={item.name} href={item.href} onClick={() => setOpen(false)}><span>drwxr-xr-x</span> {item.name}/ <ArrowUpRight size={12} /></a>)}</div></section>
+              <section><p className="terminal-command">arun@portfolio:~$ ls -la</p><h2># NAVIGATE</h2><div className="terminal-directory">{[{ name: "home", href: "/" }, { name: "skills", href: "/#skills" }, { name: "work", href: "/work/" }, { name: "blog", href: "/blog/" }, { name: "activity", href: "/#activity" }, { name: "contact", href: "/#contact" }].map((item) => <a key={item.name} href={item.href} onClick={() => setOpen(false)}><span>drwxr-xr-x</span> {item.name}/ <ArrowUpRight size={12} /></a>)}</div></section>
               <div className="terminal-socials"><a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={`mailto:${profile.email}`}>Email ↗</a></div>
             </div><div className="terminal-status"><span>● PROFILE LOADED</span><span>UDUPI / INDIA</span></div>
           </section>

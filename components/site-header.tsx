@@ -6,9 +6,9 @@ import { Menu, X } from "lucide-react";
 import { PortfolioTerminal } from "./portfolio-terminal";
 import { profile } from "@/lib/portfolio";
 
-export function SiteHeader({ work = false }: { work?: boolean }) {
+export function SiteHeader({ work = false, blog = false }: { work?: boolean; blog?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const home = work ? "/" : "";
+  const home = work || blog ? "/" : "";
   return (
     <header className="site-header">
       <div className="header-inner wrap">
@@ -21,6 +21,7 @@ export function SiteHeader({ work = false }: { work?: boolean }) {
             <a key={item.label} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</a>
           ))}
           <Link href="/work/" aria-current={work ? "page" : undefined} onClick={() => setMenuOpen(false)}>Work</Link>
+          <Link href="/blog/" aria-current={blog ? "page" : undefined} onClick={() => setMenuOpen(false)}>Blog</Link>
           <a href={profile.resume} target="_blank" rel="noopener noreferrer" aria-label="Resume (PDF, opens in a new tab)" onClick={() => setMenuOpen(false)}>Resume</a>
           <a href="https://arun-private-intelligence.arun-private-intelligence.workers.dev/" title="Private reports — sign-in required" onClick={() => setMenuOpen(false)}>Reports</a>
           <a href={`${home}#contact`} onClick={() => setMenuOpen(false)}>Contact</a>

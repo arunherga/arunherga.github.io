@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 450" width="1200" height="900">
+  <title>Satellite dish and stacks of rupee coins above the city</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#122f29"/><stop offset="1" stop-color="#35674b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0H32" stroke="#b6ffb7" fill="none" opacity=".3"/>
+    </pattern>
+    <pattern id="windows" width="13" height="15" patternUnits="userSpaceOnUse">
+      <path d="M3 2h5v8H3z" fill="#71a569" opacity=".55"/>
+    </pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0" stroke="#1c4b3f" fill="none"/>
+    </pattern>
+    <g id="coin" stroke="#18352c" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M-56 0v12c0 21 112 21 112 0V0" fill="#c29c38"/>
+      <path d="M-53 5v10m6-7v11m7-9v11m8-9v11m9-10v11m9-9v11m10-10v11m10-11v11m10-12v11m9-12v10m9-12v11m8-13v10m7-13v11m5-14v11" stroke-width="2" stroke="#856523"/>
+      <ellipse rx="56" ry="15" fill="#f6d263"/>
+      <ellipse rx="43" ry="10" fill="#ffeb9b" stroke="#d4ae44" stroke-width="1.8"/>
+    </g>
+    <g id="pile">
+      <use xlink:href="#coin"/><use xlink:href="#coin" y="-13"/><use xlink:href="#coin" y="-26"/><use xlink:href="#coin" y="-39"/>
+    </g>
+    <g id="spark" fill="#e5fa92"><path d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2z"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v450H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v450H0z"/>
+  <circle cx="197" cy="239" r="158" fill="#bada68"/>
+  <path d="M40 235A158 158 0 0 0 355 235z" fill="url(#lines)" opacity=".5"/>
+  <circle cx="197" cy="239" r="181" stroke="#9bc67c" stroke-dasharray="3 6" fill="none"/>
+  <path d="M0 285h33v-38h34v29h25v27h38v-42h51v28h38v-34h25v40h43v-58h13v-8h19v8h10v25h13v-64h39v84h45v-26h63v47h25v-88h38v44h18v-36h30v227H0z" fill="#214b40"/>
+  <path d="M0 300h52v-17h41v47h29v-29h56v66h32v-40h50v-30h30v-20h35v33h33v-24h47v26h67v-11h41v-17h46v-26h41v192H0z" fill="#152f2b"/>
+  <path d="M0 304h49v-17h40v147H0zM218 332h45v-29h26v129h-71zM520 291h40v-27h40v165h-80zM345 202h32v80h-32z" fill="url(#windows)"/>
+  <g fill="none" stroke="#cdee82" stroke-width="5" stroke-linecap="round">
+    <path d="M263 114a46 46 0 0 1 46 48"/>
+    <path d="M264 89a71 71 0 0 1 70 73" opacity=".8"/>
+    <path d="M265 64a96 96 0 0 1 94 98" opacity=".55"/>
+    <path d="M266 39a121 121 0 0 1 118 123" opacity=".3"/>
+  </g>
+  <g stroke="#112f26" stroke-width="4" stroke-linejoin="round">
+    <path d="M164 268v99h21v-99m-12 12-62 87h16l46-64 43 64h17z" fill="#e3eed8"/>
+    <path d="M99 365h143v13H99z" fill="#9fbb9b"/>
+    <g transform="translate(191 218) rotate(43)">
+      <path d="M-119 0C-92 138 92 138 119 0Z" fill="#aad2ad"/>
+      <path d="M-119 0C-70 114 47 116 91 14Z" fill="#eff5d8" stroke="none"/>
+      <path d="M-107 12Q-52 99 5 101M-41 16Q-26 94 22 100M61 17Q60 77 37 94" fill="none" stroke-width="2" stroke="#639078"/>
+      <ellipse rx="119" ry="24" fill="#f5f7df"/>
+      <ellipse rx="105" ry="16" fill="#568572" stroke="none"/>
+      <path d="M-83 8 0-89 84 9M0-89V6" fill="none"/>
+      <path d="M-10-76v-24h20v24z" fill="#f7d968"/><rect x="-15" y="-104" width="30" height="11" fill="#f4f9df" rx="4"/>
+    </g>
+    <path d="M137 298c-40 70 89 17 121 62s59 28 100 34" fill="none" stroke-width="5" stroke="#86b491"/>
+    <path d="M0 379h600v71H0z" fill="#12302a"/><path d="M0 384h600" stroke="#81ae7a" stroke-width="2"/>
+  </g>
+  <ellipse cx="418" cy="398" rx="166" ry="21" fill="#0b211e"/>
+  <use xlink:href="#pile" x="473" y="368"/><use xlink:href="#pile" x="473" y="316"/><use xlink:href="#pile" x="473" y="264"/><use xlink:href="#pile" x="473" y="212"/>
+  <use xlink:href="#pile" x="357" y="379"/><use xlink:href="#pile" x="357" y="327"/>
+  <g transform="translate(440 344) rotate(11)" stroke="#162f25" stroke-width="3">
+    <circle cx="5" cy="2" r="62" fill="#b48d2d"/><circle r="62" fill="#ffdf71"/>
+    <circle r="51" fill="#f6ca53" stroke="#ba9128"/><circle r="47" fill="none" stroke="#ffed93"/>
+    <path d="M-23-29h44M-23-15h44M-15-29C15-30 15 6-15 6h-5L6 31" fill="none" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <use xlink:href="#spark" x="60" y="97"/><use xlink:href="#spark" x="159" y="45"/><use xlink:href="#spark" x="436" y="116"/><use xlink:href="#spark" x="529" y="68"/><use xlink:href="#spark" x="565" y="195"/>
+  <path d="M23 48V23h25m504 0h25v25M23 402v25h25m504 0h25v-25" fill="none" stroke="#bedd86" stroke-width="2"/>
+</svg>
