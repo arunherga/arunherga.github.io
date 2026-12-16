@@ -30,11 +30,11 @@ What attracted my attention was the unusual relationship between its market capi
 
 ### The valuation anomaly
 
-I’ve used the September 2026 financial analysis and an assumed purchase price of ₹24 per share.
+I’ve used DEN’s September 2026 financials and its [NSE closing price on 16 December 2026](https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16122026.csv) (CSV), rounded to the nearest rupee. That gives me a reference price of ₹24 per share for all the calculations below.
 
 | Financial metric | Approximate value |
 |---|---:|
-| Assumed purchase price per share | ₹24 |
+| Closing price per share (rounded) | ₹24 |
 | Outstanding shares | 47.72 crore |
 | Market capitalisation | ₹1,145 crore |
 | Cash and financial reserves | ₹3,417 crore |
@@ -45,7 +45,7 @@ I’ve used the September 2026 financial analysis and an assumed purchase price 
 | Market cap to net financial assets | 0.34x |
 | Discount to net financial assets | 66.4% |
 
-*₹24 is the assumed cost per share for this analysis. It may differ from the current market price. Financial reserves include investments and should not be confused with immediately distributable cash.*
+*Financial reserves include investments and should not be confused with immediately distributable cash.*
 
 In simple terms, an investor purchasing DEN at ₹24 per share is acquiring a proportional economic interest in a company holding approximately ₹71 per share in net cash and current investments.
 
