@@ -617,6 +617,19 @@ Ultimately, the most important question is not whether DEN Networks has ₹3,400
 
 That is the ₹3,400 crore paradox.
 
+## Sources and publication notes
+
+| Source | Purpose |
+|---|---|
+| [DEN September 2026 financial results – NSE filing](https://nsearchives.nseindia.com/corporate/DEN_13102026170247_13Oct26ResuGkbrhs.pdf#page=11) | Consolidated results for the quarter and half year ended 30 September 2026 |
+| [DEN historical investor presentation](https://dennetworks.com/upload/investor_events/Den_Edelweiss%20Management%20Connect%20and%20Investor%20Meeting.pdf#page=18) | Company history and expansion |
+| [DEN 2015 fact sheet](https://dennetworks.com/investors/Den_networks_Fact%20Sheet.pdf#page=1) | Historical subscriber base and business verticals |
+| [DEN FY2014–15 annual report](https://dennetworks.com/upload/annuallpdf/Annual%20Report%202014-15.pdf#page=7) | Historical operating performance |
+| [DEN FY2011–12 annual report](https://dennetworks.com/upload/annuallpdf/DEN_AnnualReportFY12.pdf#page=42) | Incorporation and listing history |
+| [DEN official corporate announcements](https://dennetworks.com/corporate-announcement) | Updates on potential corporate actions |
+
+DEN’s September 2026 filing reports financial figures in millions of rupees, except for per-share amounts. I’ve converted those figures to crores for this article (₹10 million = ₹1 crore).
+
 ---
 
 *Disclaimer: This article is intended for educational and research purposes. The valuation scenarios are illustrative, and no dividend, buyback, merger, capital reduction or delisting is assumed to have been announced. Readers should independently verify financial statements, regulatory requirements and prevailing market prices.*
