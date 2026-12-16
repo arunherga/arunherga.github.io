@@ -42,9 +42,9 @@ export default async function Article({ params }: Props) {
     author: { "@type": "Person", name: profile.name, url: "https://arunbhat.com/" },
   };
   const contents = (
-    <ol>
+    <ul>
       {sections.map(({ id, title }) => <li key={id}><a href={`#${id}`}>{title}</a></li>)}
-    </ol>
+    </ul>
   );
   return (
     <article className="blog-article">
