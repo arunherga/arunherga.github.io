@@ -628,8 +628,6 @@ That is the ₹3,400 crore paradox.
 | [DEN FY2011–12 annual report](https://dennetworks.com/upload/annuallpdf/DEN_AnnualReportFY12.pdf#page=42) | Incorporation and listing history |
 | [DEN official corporate announcements](https://dennetworks.com/corporate-announcement) | Updates on potential corporate actions |
 
-DEN’s September 2026 filing reports financial figures in millions of rupees, except for per-share amounts. I’ve converted those figures to crores for this article (₹10 million = ₹1 crore).
-
 ---
 
 *Disclaimer: This article is intended for educational and research purposes. The valuation scenarios are illustrative, and no dividend, buyback, merger, capital reduction or delisting is assumed to have been announced. Readers should independently verify financial statements, regulatory requirements and prevailing market prices.*
